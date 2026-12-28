@@ -23,4 +23,7 @@ Show working automation early: a login API test that runs on every pull request 
 Basket and checkout API tests (next slice), UI tests.
 
 ## Plan vs. result
-Filled in at the end.
+- Planned: login API tests running on every pull request. Result: 2 tests pass locally and in CI.
+- Learned: my first idea was to start with an E2E login test. Starting with the API let me validate the behavior faster.
+- Surprise: a wrong password returns plain text, not JSON.
+- Next: basket and checkout API tests. The E2E login test comes in Module 3.
